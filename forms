@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Awareness Survey</title>
+</head>
+<body>
+    <header>
+        <h1>Cybersecurity Awareness Survey</h1>
+        <p>Please answer the following questions honestly.</p>
+    </header>
+
+    <hr>
+
+    <form>
+        <!-- 1. Name -->
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+        <!-- 2. Email -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@email.com"><br><br>
+
+        <!-- 3. Gender (Radio Buttons) -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <!-- 4. Cybersecurity Awareness (Dropdown) -->
+        <label for="level">How would you rate your cybersecurity knowledge?</label><br>
+        <select id="level" name="level">
+            <option value="">--Select--</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="expert">Expert</option>
+        </select><br><br>
+
+        <!-- 5. Safe Practices (Checkboxes) -->
+        <label>Which of the following do you practice regularly?</label><br>
+        <input type="checkbox" id="pw" name="practice" value="strong-passwords">
+        <label for="pw">Use strong passwords</label><br>
+
+        <input type="checkbox" id="2fa" name="practice" value="2fa">
+        <label for="2fa">Enable 2-Factor Authentication</label><br>
+
+        <input type="checkbox" id="update" name="practice" value="updates">
+        <label for="update">Keep software updated</label><br>
+
+        <input type="checkbox" id="phishing" name="practice" value="phishing-awareness">
+        <label for="phishing">Avoid clicking suspicious links</label><br><br>
+
+        <!-- 6. Opinion (Textarea) -->
+        <label for="opinion">What steps do you think can improve cybersecurity awareness?</label><br>
+        <textarea id="opinion" name="opinion" rows="4" cols="40" placeholder="Your answer here..."></textarea><br><br>
+
+        <!-- 7. Submit Button -->
+        <button type="submit">Submit Survey</button>
+    </form>
+
+    <hr>
+
+    <footer>
+        <p>© 2025 CyberSafety Team | Stay Safe Online!</p>
+    </footer>
+</body>
+</html>
